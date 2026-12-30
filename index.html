@@ -26,43 +26,23 @@
         <h1 id="name">Aram <i>Amiry</i></h1>
         <p class="intro">I’m a web developer working on UvA AI Chat and a student of artificial intelligence at the University of Amsterdam. I’m especially interested in computer vision research.</p>
       </div>
-      <figure>
-        <!-- Static print. The optional control changes the angle of the inner lines. -->
-        <svg viewBox="-220 -220 440 440" aria-hidden="true" fill="none" stroke="currentColor">
-          <defs>
-            <ellipse id="line" cx="83" rx="107" ry="48"/>
-            <g id="fan">
-              <use href="#line"/><use href="#line" transform="rotate(5)"/>
-              <use href="#line" transform="rotate(10)"/><use href="#line" transform="rotate(15)"/>
-              <use href="#line" transform="rotate(20)"/><use href="#line" transform="rotate(25)"/>
-            </g>
-            <g id="quarter">
-              <use href="#fan"/><use href="#fan" transform="rotate(30)"/><use href="#fan" transform="rotate(60)"/>
-            </g>
-            <g id="iris">
-              <use href="#quarter"/><use href="#quarter" transform="rotate(90)"/>
-              <use href="#quarter" transform="rotate(180)"/><use href="#quarter" transform="rotate(270)"/>
-            </g>
-          </defs>
-          <circle r="158" fill="#DDAEAD" stroke="none"/>
-          <circle r="199" stroke-dasharray="1 6"/>
-          <path d="M-215 0h30 M185 0h30 M0 -215v30 M0 185v30"/>
-          <use href="#iris" stroke-width=".85"/>
-          <use id="focus" href="#iris" transform="scale(.74) rotate(2)" stroke="#713B4B"/>
-          <circle r="39" fill="#421f30"/>
-          <circle r="5" fill="#F7EEE5"/>
-        </svg>
-        <figcaption>
-          <span class="label">Fig. 01 / Iris</span>
-          <label hidden>Focus <input type="range" min="40" max="100" value="74"></label>
-        </figcaption>
-      </figure>
+      <div class="reel">
+        <div class="album">
+          <canvas hidden width="1080" height="1200" role="img" aria-label="An instant camera printing an illustration of Amsterdam’s canals at sunset"></canvas>
+          <div class="stack">
+            <figure><img src="./canal.svg" alt="Illustrated canal houses at sunset"><figcaption>Amsterdam</figcaption></figure>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section id="work" aria-labelledby="projects">
-      <h2 id="projects">Selected <i>projects</i></h2>
-      <!-- Duplicate an article for each project. -->
+      <div class="stage">
+        <h2 id="projects">Selected <i>projects</i></h2>
+        <div class="film">
+      <!-- Replace each blank frame with a copy of a project article. -->
       <article>
+        <img src="./food.svg" alt="">
         <h3><a href="https://github.com/aram-iry/neuralnetworks">Food image classification <span aria-hidden="true">↗</span></a></h3>
         <div>
           <p>I used MobileNetV3 Small to classify photos of food. I adapted the model’s final layer for the food categories and set up a training pipeline that plots which categories the model confuses.</p>
@@ -70,12 +50,17 @@
         </div>
       </article>
       <article>
+        <img src="./whale.svg" alt="">
         <h3><a href="https://github.com/aram-iry/infovis">Whales and human activity <span aria-hidden="true">↗</span></a></h3>
         <div>
           <p>How do fishing and shipping affect whales? For this group project at the University of Amsterdam, I combined marine datasets, created several visualizations and helped write the story that connects them.</p>
           <p class="label">Jupyter / Data visualization</p>
         </div>
       </article>
+      <div class="blank"><span class="label">Frame 03 / Future project</span></div>
+      <div class="blank"><span class="label">Frame 04 / Future project</span></div>
+        </div>
+      </div>
     </section>
 
     <!-- Copy a list item for each new role or course, newest first. -->
@@ -104,7 +89,7 @@
         </li>
       </ul>
     </section>
-    <section id="education" class="split" aria-labelledby="studies">
+    <section id="education" aria-labelledby="studies">
       <h2 id="studies">Education</h2>
       <ul>
         <li>
@@ -122,8 +107,8 @@
     <section class="split" aria-labelledby="bio">
       <h2 id="bio">About <i>me</i></h2>
       <div>
-        <p class="label">Research interests</p>
-        <p>What makes two images look alike to a computer? That’s what draws me to computer vision. I’m curious about which details a model picks up on and how those compare with what we notice first.</p>
+        <p>At the University of Amsterdam, I study how models learn. When I switch from coursework to web development on UvA AI Chat, my attention shifts to the person at the keyboard. What do they expect the system to do, and how much can they tell from the interface?</p>
+        <p>With my food classifier, I’m most curious about the mistakes. If two dishes look alike, is it picking up on the ingredients, the shape of the plate, or the lighting? That’s the kind of question I’d like to explore in computer vision research.</p>
       </div>
     </section>
   </main>
@@ -139,15 +124,6 @@
       </div>
     </div>
   </footer>
-  <script>
-    const slider = document.querySelector('figure input');
-    const iris = document.getElementById('focus');
-    function adjustFocus() {
-      iris.setAttribute('transform', `scale(${slider.value / 100}) rotate(2)`);
-    }
-    slider.addEventListener('input', adjustFocus);
-    adjustFocus();
-    slider.parentElement.hidden = false;
-  </script>
+  <script src="./camera.js"></script>
 </body>
 </html>

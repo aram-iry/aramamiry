@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480">
+ <defs>
+  <pattern id="cloth" width="64" height="64" patternUnits="userSpaceOnUse" patternTransform="rotate(15)"><rect width="64" height="64" fill="#fff0c3"/><path stroke="#e65747" stroke-opacity=".55" stroke-width="32" d="M16 0v64M0 16h64"/></pattern>
+  <g id="egg" fill="#fff8dc" stroke="#29282a" stroke-width="5"><path d="M-121-46C-89-114-22-90 34-98S136-34 99 12 90 92 10 93-154 25-121-46Z"/><circle r="57" fill="#f5c46b"/><path d="M-34-13Q-27-34-5-36" stroke="#fff8dc" stroke-width="10" fill="none" stroke-linecap="round"/></g>
+ </defs>
+ <path fill="url(#cloth)" d="M0 0h480v480H0z"/><circle cx="250" cy="255" r="207" fill="#352628"/><circle cx="240" cy="240" r="207" fill="#90dcca" stroke="#29282a" stroke-width="6"/><circle cx="240" cy="240" r="176" fill="none" stroke="#27736b" stroke-width="4"/>
+ <use href="#egg" transform="translate(210 169) rotate(-30)"/><use href="#egg" transform="translate(277 302) rotate(151)"/>
+ <path fill="none" stroke="#29282a" stroke-width="8" d="M109 169v-60h60m142 0h60v60M109 311v60h60m142 0h60v-60"/>
+</svg>
