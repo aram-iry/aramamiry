@@ -3,11 +3,151 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Aram | Portfolio</title>
+  <title>Aram Amiry | Web developer</title>
+  <meta name="description" content="Web development, computer vision and data visualization. Selected projects and contact details for Aram Amiry.">
+  <link rel="stylesheet" href="./style.css">
 </head>
-<body>
-  <h1>Hi, I'm Aram</h1>
-  <p>Third-year BSc AI student.</p>
-  <p><a href="https://github.com/aram-iry">My GitHub</a></p>
+<body id="top">
+  <!-- PORTFOLIO CONTENT: edit the text and links here, plus the metadata above. -->
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="mark" href="#top" aria-label="Aram Amiry, back to top">A<i>A</i></a>
+    <nav aria-label="Main">
+      <a href="#work">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="name">
+      <div>
+        <p class="label">Web developer / Amsterdam</p>
+        <h1 id="name">Aram <i>Amiry</i></h1>
+        <p class="intro">I’m a web developer working on UvA AI Chat and a student of artificial intelligence at the University of Amsterdam. I’m especially interested in computer vision research.</p>
+      </div>
+      <figure>
+        <!-- Static print. The optional control changes the angle of the inner lines. -->
+        <svg viewBox="-220 -220 440 440" aria-hidden="true" fill="none" stroke="currentColor">
+          <defs>
+            <ellipse id="line" cx="83" rx="107" ry="48"/>
+            <g id="fan">
+              <use href="#line"/><use href="#line" transform="rotate(5)"/>
+              <use href="#line" transform="rotate(10)"/><use href="#line" transform="rotate(15)"/>
+              <use href="#line" transform="rotate(20)"/><use href="#line" transform="rotate(25)"/>
+            </g>
+            <g id="quarter">
+              <use href="#fan"/><use href="#fan" transform="rotate(30)"/><use href="#fan" transform="rotate(60)"/>
+            </g>
+            <g id="iris">
+              <use href="#quarter"/><use href="#quarter" transform="rotate(90)"/>
+              <use href="#quarter" transform="rotate(180)"/><use href="#quarter" transform="rotate(270)"/>
+            </g>
+          </defs>
+          <circle r="158" fill="#DDAEAD" stroke="none"/>
+          <circle r="199" stroke-dasharray="1 6"/>
+          <path d="M-215 0h30 M185 0h30 M0 -215v30 M0 185v30"/>
+          <use href="#iris" stroke-width=".85"/>
+          <use id="focus" href="#iris" transform="scale(.74) rotate(2)" stroke="#713B4B"/>
+          <circle r="39" fill="#421f30"/>
+          <circle r="5" fill="#F7EEE5"/>
+        </svg>
+        <figcaption>
+          <span class="label">Fig. 01 / Iris</span>
+          <label hidden>Focus <input type="range" min="40" max="100" value="74"></label>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="work" aria-labelledby="projects">
+      <h2 id="projects">Selected <i>projects</i></h2>
+      <!-- Duplicate an article for each project. -->
+      <article>
+        <h3><a href="https://github.com/aram-iry/neuralnetworks">Food image classification <span aria-hidden="true">↗</span></a></h3>
+        <div>
+          <p>I used MobileNetV3 Small to classify photos of food. I adapted the model’s final layer for the food categories and set up a training pipeline that plots which categories the model confuses.</p>
+          <p class="label">Python / PyTorch / torchvision</p>
+        </div>
+      </article>
+      <article>
+        <h3><a href="https://github.com/aram-iry/infovis">Whales and human activity <span aria-hidden="true">↗</span></a></h3>
+        <div>
+          <p>How do fishing and shipping affect whales? For this group project at the University of Amsterdam, I combined marine datasets, created several visualizations and helped write the story that connects them.</p>
+          <p class="label">Jupyter / Data visualization</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Copy a list item for each new role or course, newest first. -->
+    <section id="experience" class="split" aria-labelledby="jobs">
+      <h2 id="jobs">Experience</h2>
+      <ul>
+        <li>
+          <p class="label">Jul 2026 to present</p>
+          <h3>Student Assistant AI Development</h3>
+          <p>Universiteit van Amsterdam</p>
+        </li>
+        <li>
+          <p class="label">Jan 2026 to May 2026</p>
+          <h3>Assistant Teacher</h3>
+          <p>Stichting Studiebegeleiding Leiden</p>
+        </li>
+        <li>
+          <p class="label">Jul 2024 to Dec 2025</p>
+          <h3>Pharmaceutical Operator</h3>
+          <p>SPITS Alkmaar BV</p>
+        </li>
+        <li>
+          <p class="label">Aug 2023 to Aug 2024</p>
+          <h3>Digitization Operator</h3>
+          <p>Picturae</p>
+        </li>
+      </ul>
+    </section>
+    <section id="education" class="split" aria-labelledby="studies">
+      <h2 id="studies">Education</h2>
+      <ul>
+        <li>
+          <p class="label">Sep 2026 to Jan 2027</p>
+          <h3>Exchange semester</h3>
+          <p>Universitat Autònoma de Barcelona</p>
+        </li>
+        <li>
+          <p class="label">2024 to 2027 (expected)</p>
+          <h3>BSc Artificial Intelligence</h3>
+          <p>University of Amsterdam</p>
+        </li>
+      </ul>
+    </section>
+    <section class="split" aria-labelledby="bio">
+      <h2 id="bio">About <i>me</i></h2>
+      <div>
+        <p class="label">Research interests</p>
+        <p>What makes two images look alike to a computer? That’s what draws me to computer vision. I’m curious about which details a model picks up on and how those compare with what we notice first.</p>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap split">
+      <h2>Get in <i>touch</i></h2>
+      <div>
+        <p>Have a project in mind or a question about my work? Send me a message on LinkedIn.</p>
+        <div class="links">
+          <a href="https://www.linkedin.com/in/aram-amiry-b69264293/">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/aram-iry">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script>
+    const slider = document.querySelector('figure input');
+    const iris = document.getElementById('focus');
+    function adjustFocus() {
+      iris.setAttribute('transform', `scale(${slider.value / 100}) rotate(2)`);
+    }
+    slider.addEventListener('input', adjustFocus);
+    adjustFocus();
+    slider.parentElement.hidden = false;
+  </script>
 </body>
 </html>
